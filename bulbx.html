@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<img id="myImage" onclick="changeImage()" src="unsolved.png" width="100" height="180" alt="Rubik's Cube">
+
+<p>Click the image to change it.</p>
+
+<script>
+function changeImage() {
+  var image = document.getElementById('myImage');
+  if (image.src.includes("unsolved.png")) {
+    image.src = "3x3.png";
+  } else {
+    image.src = "unsolved.png";
+  }
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Skewb</title>
+
+<style>
+body {
+background: #EDCFB9;
+}
+
+a {
+text-decoration:none;
+color: black;
+} 
+
+	p {
+	color: black;
+	}
+	p:target {
+	 color: black;
+	 font-size: 40px;
+     background: #81FBB8;
+	  }
+* {
+  box-sizing: border-box;
+}
+
+
+
+/* Style the header */
+header {
+  background-color: #BC9F8B;
+  padding: 15px;
+  text-align: center;
+  font-size: 35px;
+  color: white;
+}
+
+/* Container for flexboxes */
+section {
+  display: -webkit-flex;
+  display: flex;
+}
+
+/* Style the navigation menu */
+nav {
+  -webkit-flex: 1;
+  -ms-flex: 1;
+  flex: 1;
+  background: #E1F0DA;
+  padding: 20px;
+  
+}
+
+
+/* Style the list inside the menu */
+nav ul {
+	position: fixed;
+  list-style-type: none;
+  padding: 0;
+}
+
+/* Style the content */
+article {
+  -webkit-flex: 3;
+  -ms-flex: 3;
+  flex: 3;
+background-color: #C6DCBA;
+padding: 10px;
+}
+
+
+footer {
+	background-color: #C65F58; 
+	color: #f2f2f2; 
+	text-align: center; 
+	padding: 1px;
+	position: relative; 
+	bottom: 0;
+	width: 100%;
+	height: 200px;
+	
+	}
+	
+	.fut {
+	font-size: 1em;
+	margin-left: -50px;
+	color: white;
+	margin-top:-100px;
+	}
+	
+.img {
+	margin-top:-120px;
+
+	}
+
+
+
+
+/* Responsive layout - makes the menu and the content (inside the section) sit on top of each other instead of next to each other */
+@media (max-width: 600px) {
+  section {
+    -webkit-flex-direction: column;
+    flex-direction: column;
+  }
+}
+.navbar {
+  overflow: hidden;
+  background-color: #C65F58;
+}
+
+.navbar a {
+  float: left;
+  text-decoration:none;
+  font-size: 20px;
+  color: white;
+  text-align: center;
+  padding: 16px 18px;
+  text-decoration: none;
+}
+
+.dropdown {
+  float: left;
+  overflow: hidden;
+}
+
+.dropdown .dropbtn {
+  font-size: 20px;  
+  border: none;
+  outline: none;
+  color: white;
+  padding: 16px 18px;
+  background-color: inherit;
+  font-family: inherit;
+  margin: 0;
+}
+
+.navbar a:hover, .dropdown:hover .dropbtn {
+  background-color: #CD104D;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #E9EFEC;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  float: none;
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.dropdown-content a:hover {
+  background-color: #ddd;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block; 
+}
+
+
+img {
+margin-left:20px;
+}
+
+p {
+font-size: 30px;
+margin-left:300px;
+}
+
+.uh {
+margin-left: 200px;
+}
+
+.button {
+ display: inline-block;
+  padding: 5px 10px;
+  font-size: 15px;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  outline: none;
+  background-color: #04AA6D;
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 9px #999;
+  color: white;
+  transition-duration: 0.4s;
+  cursor: pointer;
+
+
+ 
+  background-color: white; 
+  color: black; 
+  border: 2px solid #04AA6D;
+}
+
+.button:hover {
+  background-color: #04AA6D;
+  color: white;
+}
+
+.button:active {
+  background-color: #3e8e41;
+  box-shadow: 0 5px #666;
+  transform: translateY(4px);
+}
+
+
+
+</style>
+</head>
+
+<body bgcolor=#C7C8CC>
+
+<embed name="GoodEnough" src="D:\rubiks website new\005506_rubik39s-cube-3x3-51131.mp3" loop="true" hidden="true" autostart="true">
+
+<div class="navbar">
+	<a href="D:\rubiks website new\home rubiks.html">Home</a>
+	<a href="D:\rubiks website new\About.html">About</a>
+		<div class="dropdown">
+		<button class="dropbtn">Categories
+		<i class="idk"> </i>
+		</button>
+			<div class=" dropdown-content">
+			<a href="D:\rubiks website new\standardrubiks.html">Standard</a>
+			<a href="D:\rubiks website new\skewbpractice.html">Skewbs</a>
+			<a href="D:\rubiks website new\other variations.html">Other Variations</a>
+			</div>
+		</div>
+	<a href="D:\rubiks website new\speedcubing.html">Samples</a>	
+	<a href="#" id="redirectButton" style="margin-left: 800px;"><img src="D:\rubiks website new\nmode.png" height=40 width=40 ></a>
+	
+	<script>
+    document.getElementById('redirectButton').addEventListener('click', function() {
+      window.location.href = "file:///D:/rubiks%20website%20new/rubiks%20orig/skewbpracticex.html";
+    });
+  </script>	
+</div>
+
+<header>
+  <h2 id="up">Skewbs</h2>
+</header>
+
+<section>
+  <nav>
+    <ul>
+      <button class="button"><li><a href="#sd">Skewb Diamond</a></li></button><br><br>
+      <button class="button"><li><a href="#skewb">Skewb</a></li></button><br><br>
+      <button class="button"><li><a href="#ssd">Super Skewb Diamond</a></li></button><br><br>
+	  <button class="button"><li><a href="#su">Skewb Ultimate</a></li></button><br><br>
+      <button class="button"><li><a href="#sk">Skewb Kite</a></li></button><br><br>
+      <button class="button"><li><a href="#sb">Skewb Ball</a></li></button><br>
+	  <li class="uh" style="position: fixed" ><a href="#up"><img src="D:\rubiks website new\button.png"></a></li>
+	  
+	  <li><a href="D:\rubiks website new\standardrubiks.html"><img src="D:\rubiks website new\st button.gif" align=left height=90 width=90></a>
+		<a href="D:\rubiks website new\other variations.html"><img src="D:\rubiks website new\o button.gif" align=right height=85 width=85></a></li>
+
+    </ul>
+  </nav>
+  
+  <article>
+   <a href="https://rubiks.fandom.com/wiki/Skewb_Diamond"><img src="D:\rubiks website new\sd.png" align=left height=250 width=250></a>
+	<p id="sd">The Skewb Diamond is an octahedron-shaped combination puzzle similar to the Rubik's Cube. It has 14 movable pieces which can be rearranged in a total of 138,240 possible combinations. This puzzle is the dual polyhedron of the Skewb. It was invented by Uwe Mèffert, a German puzzle inventor and designer.</p>
+	<br><br><br><br><br><br><br><br>
+	
+	<a href="https://ruwix.com/twisty-puzzles/skewb-pyraminx-mod-skewb-diamond/"><img src="D:\rubiks website new\skewb.png" align=left height=250 width=250></a>
+	<p id="skewb">The Skewb is a combination puzzle and a mechanical puzzle similar to the Rubik's Cube. It was invented by Tony Durham and marketed by Uwe Mèffert. Although it is cubical, it differs from the typical cubes' construction; its axes of rotation pass through the corners of the cube, rather than the centers of the faces. There are four axes, one for each space diagonal of the cube. As a result, it is a deep-cut puzzle in which each twist affects all six faces.</p>
+	<br><br><br><br><br><br><br><br>
+	
+	<a href="https://rubiks.fandom.com/wiki/Skewb_Diamond"><img src="D:\rubiks website new\ssd.png" align=left height=250 width=250></a>
+	<p id="ssd">The Super Skewb Diamond, also known as Diamond Octahedron is a larger version of the Skewb Diamond. Rotation is not about the points of the diamond; rather it is along each of the four sets of two planes that divide the puzzle between opposite faces. </p>
+	<br><br><br><br><br><br><br><br><br><br>
+	
+	<a href="https://youtu.be/o_gCGbvDivk"><img src="D:\rubiks website new\su.png" align=left height=250 width=250></a>
+	<p id="su">The Skewb Ultimate, originally marketed as the Pyraminx Ball, is a twelve-sided puzzle derivation of the Skewb, produced by German toy-maker Uwe Mèffert. Most versions of this puzzle are sold with six different colors of stickers attached, with opposite sides of the puzzle having the same color; however, some early versions of the puzzle have a full set of 12 colors.</p>
+	<br><br><br><br><br><br><br><br>
+	
+	<a href="https://youtu.be/5izM4GXNDKg?t=486"><img src="D:\rubiks website new\sk.png" align=left height=250 width=250></a>
+	<p id="sk">The Skewb Kite, also known as the Rhombic Dodecahedron, is a shape modification of the standard Skewb puzzle. Unlike the regular Skewb, where all pieces can rotate freely, the Skewb Kite has pieces that require specific orientations.</p>
+	<br><br><br><br><br><br><br><br>
+
+	<img src="D:\rubiks website new\bilog.png" align=left height=250 width=250>
+	<p id="sb">A Skewb Ball is a 3D puzzle that resembles a ball with triangular and square faces. It's similar to a Rubik's Cube in that the goal is to scramble the colors and then return them to their original positions. However, the Skewb Ball has a unique twisting mechanism, allowing you to rotate groups of squares and triangles around the center of the ball.</p>
+	
+  </article>
+</section>
+
+
+<footer>
+<img src="D:\rubiks website new\logo.gif" height=90 width=90 style="margin-left:-1200px; margin-top: 50px;" >
+	<p class="fut">
+		Ashley Venice Nosquial<br>
+		09483922377<br>
+		ashley_venice_nosquial@bec.edu.ph<br><br>
+		&copy All rights reserved 2024
+		
+	</p>
+
+	
+	<div class="img">
+	<a href="https://web.facebook.com/avientots"><img src="D:\rubiks website new\fb.png" height=30 width=30 style="margin-left: 1300px;"></a><br>
+	<a href="https://www.instagram.com/avientots/profilecard/?igsh=MTI0N2V0ejNzNmF1eA=="><img src="D:\rubiks website new\ig.png" height=30 width=30 style="margin-left: 1300px;"></a><br>
+	<a href="https://x.com/Ashiezeee?t=8TsSOAWW6-rIdWh5XkeT7A&s=09"><img src="D:\rubiks website new\x.png" height=30 width=30 style="margin-left: 1300px;"></a>
+	</div>
+</footer>
+
+</body>
+</html>
+
